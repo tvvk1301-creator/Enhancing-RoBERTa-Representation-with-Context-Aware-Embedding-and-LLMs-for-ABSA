@@ -1,0 +1,52 @@
+# Default configuration (values taken from Sec. 3-4 of the paper)
+seeds: [42, 43, 44, 45, 46]      # report mean +/- std over these seeds
+seed: 42                         # used when --seed is not given
+split_seed: 42                   # seed for carving the validation set out of train
+val_fraction: 0.10               # validation = 10% of train, drawn by whole sentences (when no official dev set)
+
+data:
+  root: data/raw
+  processed: data/processed
+  splits: splits
+  lowercase: true                # paper Sec. 4.2
+  max_len: 192                   # paper Table 4
+
+model:
+  encoder: roberta-large
+  tokenizer: null                # null -> same name as `encoder`; local path used by the smoke test
+  tiny: false                    # true only for the CPU smoke test
+  heads: 8
+  tau: 3.0                       # decay rate of distance weighting (Eq. 5); paper does not give a value
+  dropout: 0.1
+  variant: full                  # full | roberta_only (matched baseline) | simple_fusion (h_A + W h_L, no attention/gate)
+  use_llama: true
+  use_gate: true                 # false -> fixed equal weights 1/3 (gate ablation)
+  use_cross: true
+  use_self_attn: true
+  use_local: true
+
+llama:
+  name: meta-llama/Llama-3.2-3B  # gated model: accept the licence on the HF Hub, then `huggingface-cli login`
+  load_in_4bit: true
+  max_len: 192
+  batch_size: 16
+  cache_dir: cache
+  dim: 3072                      # hidden size of Llama-3.2-3B
+
+train:
+  batch_size: 32                 # Table 4
+  lr: 2.0e-5                     # Table 4
+  head_lr: 2.0e-5                # new layers; paper uses one LR
+  weight_decay: 0.01
+  epochs: 30                     # Table 4
+  warmup_ratio: 0.1
+  grad_clip: 1.0
+  fp16: true                     # mixed precision
+  num_workers: 2
+  loss: focal
+  focal_gamma: 2.0
+  focal_alpha: balanced          # inverse-frequency class weights; use null to disable
+  select_metric: val_macro_f1    # checkpoint selection uses VALIDATION only, never test
+
+output:
+  dir: runs

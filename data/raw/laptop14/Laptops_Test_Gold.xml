@@ -1,0 +1,2741 @@
+<?xml version="1.0"?>
+<sentences>
+  <sentence id="0">
+    <text>Boot time is super fast , around anywhere from 35 seconds to 1 minute .</text>
+    <aspectTerms>
+      <aspectTerm term="Boot time" polarity="positive" from="0" to="9"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="1">
+    <text>tech support would not fix the problem unless I bought your plan for $ 150 plus .</text>
+    <aspectTerms>
+      <aspectTerm term="tech support" polarity="negative" from="0" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="2">
+    <text>Set up was easy .</text>
+    <aspectTerms>
+      <aspectTerm term="Set up" polarity="positive" from="0" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="3">
+    <text>Did not enjoy the new Windows 8 and touchscreen functions .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="negative" from="22" to="31"/>
+      <aspectTerm term="touchscreen functions" polarity="negative" from="36" to="57"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="4">
+    <text>Other than not being a fan of click pads -LRB- industry standard these days -RRB- and the lousy internal speakers , it &#x27;s hard for me to find things about this notebook I do n&#x27;t like , especially considering the $ 350 price tag .</text>
+    <aspectTerms>
+      <aspectTerm term="internal speakers" polarity="negative" from="96" to="113"/>
+      <aspectTerm term="price tag" polarity="positive" from="218" to="227"/>
+      <aspectTerm term="click pads" polarity="negative" from="30" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="5">
+    <text>No installation disk (DVD) is included .</text>
+    <aspectTerms>
+      <aspectTerm term="installation disk (DVD)" polarity="neutral" from="3" to="26"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="6">
+    <text>It &#x27;s fast , light , and simple to use .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="35" to="38"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="7">
+    <text>Works well , and I am extremely happy to be back to an apple OS .</text>
+    <aspectTerms>
+      <aspectTerm term="Works" polarity="positive" from="0" to="5"/>
+      <aspectTerm term="apple OS" polarity="positive" from="55" to="63"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="8">
+    <text>Sure it &#x27;s not light and slim but the features make up for it 100 % .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="positive" from="38" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="9">
+    <text>I am pleased with the fast log on , speedy WiFi connection and the long battery life -LRB- &gt; 6 hrs -RRB- .</text>
+    <aspectTerms>
+      <aspectTerm term="log on" polarity="positive" from="27" to="33"/>
+      <aspectTerm term="WiFi connection" polarity="positive" from="43" to="58"/>
+      <aspectTerm term="battery life" polarity="positive" from="72" to="84"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="10">
+    <text>The Apple engineers have not yet discovered the delete key .</text>
+    <aspectTerms>
+      <aspectTerm term="delete key" polarity="negative" from="48" to="58"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="11">
+    <text>Made interneting -LRB- part of my business -RRB- very difficult to maintain .</text>
+    <aspectTerms>
+      <aspectTerm term="interneting" polarity="negative" from="5" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="12">
+    <text>Luckily , for all of us contemplating the decision , the Mac Mini is priced just right .</text>
+    <aspectTerms>
+      <aspectTerm term="priced" polarity="positive" from="69" to="75"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="13">
+    <text>Super light , super sexy and everything just works .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="45" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="14">
+    <text>Only problem that I had was that the track pad was not very good for me , I only had a problem once or twice with it , But probably my computer was a bit defective .</text>
+    <aspectTerms>
+      <aspectTerm term="track pad" polarity="negative" from="37" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="15">
+    <text>It is super fast and has outstanding graphics .</text>
+    <aspectTerms>
+      <aspectTerm term="graphics" polarity="positive" from="37" to="45"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="16">
+    <text>But the mountain lion is just too slow .</text>
+    <aspectTerms>
+      <aspectTerm term="mountain lion" polarity="negative" from="8" to="21"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="17">
+    <text>Strong build though which really adds to its durability .</text>
+    <aspectTerms>
+      <aspectTerm term="durability" polarity="positive" from="45" to="55"/>
+      <aspectTerm term="build" polarity="positive" from="7" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="18">
+    <text>The battery life is excellent - 6-7 hours without charging .</text>
+    <aspectTerms>
+      <aspectTerm term="battery life" polarity="positive" from="4" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="19">
+    <text>I &#x27;ve had my computer for 2 weeks already and it works perfectly .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="49" to="54"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="20">
+    <text>And I may be the only one but I am really liking Windows 8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="positive" from="49" to="58"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="21">
+    <text>The baterry is very longer .</text>
+    <aspectTerms>
+      <aspectTerm term="baterry" polarity="positive" from="4" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="22">
+    <text>Its size is ideal and the weight is acceptable .</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="positive" from="4" to="8"/>
+      <aspectTerm term="weight" polarity="positive" from="26" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="23">
+    <text>I can say that I am fully satisfied with the performance that the computer has supplied .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="45" to="56"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="24">
+    <text>This laptop has only 2 USB ports , and they are both on the same side .</text>
+    <aspectTerms>
+      <aspectTerm term="USB ports" polarity="negative" from="23" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="25">
+    <text>It has so much more speed and the screen is very sharp .</text>
+    <aspectTerms>
+      <aspectTerm term="speed" polarity="positive" from="20" to="25"/>
+      <aspectTerm term="screen" polarity="positive" from="34" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="26">
+    <text>Everything I wanted and everything I needed and the price was great !</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="52" to="57"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="27">
+    <text>It &#x27;s not inexpensive but the Hardware performance is impressive for a computer this small .</text>
+    <aspectTerms>
+      <aspectTerm term="Hardware performance" polarity="positive" from="30" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="28">
+    <text>This thing is awesome , everything always works , everything is always easy to set up , everything is compatible , its literally everything I could ask for .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="42" to="47"/>
+      <aspectTerm term="set up" polarity="positive" from="79" to="85"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="29">
+    <text>Keyboard responds well to presses .</text>
+    <aspectTerms>
+      <aspectTerm term="Keyboard" polarity="positive" from="0" to="8"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="30">
+    <text>Lastly , Windows 8 is annoying .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="negative" from="9" to="18"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="31">
+    <text>Everything is so easy and intuitive to setup or configure .</text>
+    <aspectTerms>
+      <aspectTerm term="setup" polarity="positive" from="39" to="44"/>
+      <aspectTerm term="configure" polarity="positive" from="48" to="57"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="32">
+    <text>Biggest complaint is Windows 8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="negative" from="21" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="33">
+    <text>Only 2 usb ports ... seems kind of ... limited .</text>
+    <aspectTerms>
+      <aspectTerm term="usb ports" polarity="negative" from="7" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="34">
+    <text>It has all the expected features and more + plus a wide screen and more than roomy keyboard .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="positive" from="24" to="32"/>
+      <aspectTerm term="screen" polarity="positive" from="56" to="62"/>
+      <aspectTerm term="keyboard" polarity="positive" from="83" to="91"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="35">
+    <text>Amazing Performance for anything I throw at it .</text>
+    <aspectTerms>
+      <aspectTerm term="Performance" polarity="positive" from="8" to="19"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="36">
+    <text>The receiver was full of superlatives for the quality and performance .</text>
+    <aspectTerms>
+      <aspectTerm term="quality" polarity="positive" from="46" to="53"/>
+      <aspectTerm term="performance" polarity="positive" from="58" to="69"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="37">
+    <text>I was extremely happy with the OS itself .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="positive" from="31" to="33"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="38">
+    <text>The new MBP offers great portability and gives us confidence that we are not going to need to purchase a new laptop in 18 months .</text>
+    <aspectTerms>
+      <aspectTerm term="portability" polarity="positive" from="25" to="36"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="39">
+    <text>The criticism has waned , and now I &#x27;d be the first to recommend an Air for truly portable computing .</text>
+    <aspectTerms>
+      <aspectTerm term="portable computing" polarity="positive" from="82" to="100"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="40">
+    <text>I would have given it 5 starts was it not for the fact that it had Windows 8</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="negative" from="67" to="76"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="41">
+    <text>MS Office 2011 for Mac is wonderful , well worth it .</text>
+    <aspectTerms>
+      <aspectTerm term="MS Office 2011 for Mac" polarity="positive" from="0" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="42">
+    <text>But the performance of Mac Mini is a huge disappointment .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="negative" from="8" to="19"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="43">
+    <text>They do n&#x27;t just look good ; they deliver excellent performance .</text>
+    <aspectTerms>
+      <aspectTerm term="look" polarity="positive" from="17" to="21"/>
+      <aspectTerm term="performance" polarity="positive" from="52" to="63"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="44">
+    <text>I have had it over a year now with out a Glitch of any kind . . I love the lit up keys and screen display ... this thing is Fast and clear as can be .</text>
+    <aspectTerms>
+      <aspectTerm term="lit up keys" polarity="positive" from="75" to="86"/>
+      <aspectTerm term="screen display" polarity="positive" from="91" to="105"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="45">
+    <text>The Mountain Lion OS is not hard to figure out if you are familiar with Microsoft Windows .</text>
+    <aspectTerms>
+      <aspectTerm term="Mountain Lion OS" polarity="positive" from="4" to="20"/>
+      <aspectTerm term="Microsoft Windows" polarity="neutral" from="72" to="89"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="46">
+    <text>However , I can refute that OSX is `` FAST &#x27;&#x27; .</text>
+    <aspectTerms>
+      <aspectTerm term="OSX" polarity="negative" from="28" to="31"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="47">
+    <text>Enjoy using Microsoft Office !</text>
+    <aspectTerms>
+      <aspectTerm term="Microsoft Office" polarity="positive" from="12" to="28"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="48">
+    <text>Incredible graphics and brilliant colors .</text>
+    <aspectTerms>
+      <aspectTerm term="graphics" polarity="positive" from="11" to="19"/>
+      <aspectTerm term="colors" polarity="positive" from="34" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="49">
+    <text>Built-in apps are purely amazing .</text>
+    <aspectTerms>
+      <aspectTerm term="Built-in apps" polarity="positive" from="0" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="50">
+    <text>Cons : Screen resolution .</text>
+    <aspectTerms>
+      <aspectTerm term="Screen resolution" polarity="negative" from="7" to="24"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="51">
+    <text>From the speed to the multi touch gestures this operating system beats Windows easily .</text>
+    <aspectTerms>
+      <aspectTerm term="operating system" polarity="positive" from="48" to="64"/>
+      <aspectTerm term="Windows" polarity="negative" from="71" to="78"/>
+      <aspectTerm term="speed" polarity="positive" from="9" to="14"/>
+      <aspectTerm term="multi touch gestures" polarity="positive" from="22" to="42"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="52">
+    <text>I really like the size and I &#x27;m a fan of the ACERS .</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="positive" from="18" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="53">
+    <text>I opted for the SquareTrade 3-Year Computer Accidental Protection Warranty -LRB- $ 1500-2000 -RRB- which also support `` accidents &#x27;&#x27; like drops and spills that are NOT covered by AppleCare .</text>
+    <aspectTerms>
+      <aspectTerm term="SquareTrade 3-Year Computer Accidental Protection Warranty" polarity="positive" from="16" to="74"/>
+      <aspectTerm term="AppleCare" polarity="negative" from="180" to="189"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="54">
+    <text>It &#x27;s light and easy to transport .</text>
+    <aspectTerms>
+      <aspectTerm term="transport" polarity="positive" from="24" to="33"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="55">
+    <text>Once you get past learning how to use the poorly designed Windows 8 Set-Up you may feel frustrated .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8 Set-Up" polarity="negative" from="58" to="74"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="56">
+    <text>It &#x27;s been time for a new laptop , and the only debate was which size of the Mac laptops , and whether to spring for the retina display .</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="neutral" from="65" to="69"/>
+      <aspectTerm term="retina display" polarity="neutral" from="121" to="135"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="57">
+    <text>The reason why I choose apple MacBook because of their design and the aluminum casing .</text>
+    <aspectTerms>
+      <aspectTerm term="design" polarity="positive" from="55" to="61"/>
+      <aspectTerm term="aluminum casing" polarity="positive" from="70" to="85"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="58">
+    <text>The aluminum body sure makes it stand out .</text>
+    <aspectTerms>
+      <aspectTerm term="aluminum body" polarity="positive" from="4" to="17"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="59">
+    <text>It is very easy to integrate bluetooth devices , and USB devices are recognized almost instantly .</text>
+    <aspectTerms>
+      <aspectTerm term="integrate bluetooth devices" polarity="positive" from="19" to="46"/>
+      <aspectTerm term="USB devices" polarity="positive" from="53" to="64"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="60">
+    <text>And the fact that Apple is driving the 13 &#x27;&#x27; RMBP with the Intel4000 graphic chip seems underpowered -LRB- to me .</text>
+    <aspectTerms>
+      <aspectTerm term="Intel4000 graphic chip" polarity="negative" from="59" to="81"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="61">
+    <text>Apple removed the DVD drive Firewire port -LRB- will work with adapter -RRB- and put the SDXC slot in a silly position on the back .</text>
+    <aspectTerms>
+      <aspectTerm term="DVD drive Firewire port" polarity="neutral" from="18" to="41"/>
+      <aspectTerm term="adapter" polarity="neutral" from="63" to="70"/>
+      <aspectTerm term="SDXC slot" polarity="negative" from="89" to="98"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="62">
+    <text>The durability of the laptop will make it worth the money .</text>
+    <aspectTerms>
+      <aspectTerm term="durability" polarity="positive" from="4" to="14"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="63">
+    <text>Well designed and fast .</text>
+    <aspectTerms>
+      <aspectTerm term="designed" polarity="positive" from="5" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="64">
+    <text>But I was completely wrong , this computer is UNBELIEVABLE amazing and easy to use .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="79" to="82"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="65">
+    <text>Exactly as posted plus a great value .</text>
+    <aspectTerms>
+      <aspectTerm term="value" polarity="positive" from="31" to="36"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="66">
+    <text>The specs are pretty good too .</text>
+    <aspectTerms>
+      <aspectTerm term="specs" polarity="positive" from="4" to="9"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="67">
+    <text>Apple is unmatched in product quality , aesthetics , craftmanship , and customer service .</text>
+    <aspectTerms>
+      <aspectTerm term="product quality" polarity="positive" from="22" to="37"/>
+      <aspectTerm term="aesthetics" polarity="positive" from="40" to="50"/>
+      <aspectTerm term="craftmanship" polarity="positive" from="53" to="65"/>
+      <aspectTerm term="customer service" polarity="positive" from="72" to="88"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="68">
+    <text>It is a great size and amazing windows 8 included !</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="positive" from="14" to="18"/>
+      <aspectTerm term="windows 8" polarity="positive" from="31" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="69">
+    <text>I do not like too much Windows 8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="negative" from="23" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="70">
+    <text>Startup times are incredibly long : over two minutes .</text>
+    <aspectTerms>
+      <aspectTerm term="Startup times" polarity="negative" from="0" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="71">
+    <text>Also stunning colors and speedy</text>
+    <aspectTerms>
+      <aspectTerm term="colors" polarity="positive" from="14" to="20"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="72">
+    <text>great price free shipping what else can i ask for !!</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="6" to="11"/>
+      <aspectTerm term="shipping" polarity="positive" from="17" to="25"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="73">
+    <text>This mouse is terrific .</text>
+    <aspectTerms>
+      <aspectTerm term="mouse" polarity="positive" from="5" to="10"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="74">
+    <text>It is really thick around the battery .</text>
+    <aspectTerms>
+      <aspectTerm term="battery" polarity="neutral" from="30" to="37"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="75">
+    <text>And windows 7 works like a charm .</text>
+    <aspectTerms>
+      <aspectTerm term="windows 7" polarity="positive" from="4" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="76">
+    <text>:-RRB- Great product , great price , great delivery , and great service .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="29" to="34"/>
+      <aspectTerm term="delivery" polarity="positive" from="43" to="51"/>
+      <aspectTerm term="service" polarity="positive" from="64" to="71"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="77">
+    <text>:] It arrived so fast and customer service was great .</text>
+    <aspectTerms>
+      <aspectTerm term="customer service" polarity="positive" from="26" to="42"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="78">
+    <text>tried windows 8 and hated it !!!</text>
+    <aspectTerms>
+      <aspectTerm term="windows 8" polarity="negative" from="6" to="15"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="79">
+    <text>Set up was a breeze .</text>
+    <aspectTerms>
+      <aspectTerm term="Set up" polarity="positive" from="0" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="80">
+    <text>But I do NOT like Win8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Win8" polarity="negative" from="18" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="81">
+    <text>I am still in the process of learning about its features .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="neutral" from="48" to="56"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="82">
+    <text>I had the same reasons as most PC users : the price , the overbearing restrictions of OSX and lack of support for games .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="negative" from="46" to="51"/>
+      <aspectTerm term="OSX" polarity="negative" from="86" to="89"/>
+      <aspectTerm term="support for games" polarity="negative" from="102" to="119"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="83">
+    <text>I wanted it for it &#x27;s mobility and man , this little bad boy is very nice .</text>
+    <aspectTerms>
+      <aspectTerm term="mobility" polarity="positive" from="22" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="84">
+    <text>I found the mini to be : Exceptionally easy to set up</text>
+    <aspectTerms>
+      <aspectTerm term="set up" polarity="positive" from="47" to="53"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="85">
+    <text>Having USB3 is why I bought this Mini .</text>
+    <aspectTerms>
+      <aspectTerm term="USB3" polarity="positive" from="7" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="86">
+    <text>The sound is nice and loud ; I do n&#x27;t have any problems with hearing anything .</text>
+    <aspectTerms>
+      <aspectTerm term="sound" polarity="positive" from="4" to="9"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="87">
+    <text>It is very slim , the track pad is very much impressed with me .</text>
+    <aspectTerms>
+      <aspectTerm term="track pad" polarity="positive" from="22" to="31"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="88">
+    <text>The settings are not user-friendly either .</text>
+    <aspectTerms>
+      <aspectTerm term="settings" polarity="negative" from="4" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="89">
+    <text>Thank goodness for OpenOffice !</text>
+    <aspectTerms>
+      <aspectTerm term="OpenOffice" polarity="positive" from="19" to="29"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="90">
+    <text>Awesome form factor , great battery life , wonderful UX .</text>
+    <aspectTerms>
+      <aspectTerm term="form factor" polarity="positive" from="8" to="19"/>
+      <aspectTerm term="battery life" polarity="positive" from="28" to="40"/>
+      <aspectTerm term="UX" polarity="positive" from="53" to="55"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="91">
+    <text>i love the keyboard and the screen .</text>
+    <aspectTerms>
+      <aspectTerm term="keyboard" polarity="positive" from="11" to="19"/>
+      <aspectTerm term="screen" polarity="positive" from="28" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="92">
+    <text>However , there are MAJOR issues with the touchpad which render the device nearly useless .</text>
+    <aspectTerms>
+      <aspectTerm term="touchpad" polarity="negative" from="42" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="93">
+    <text>I &#x27;ve already upgraded o Mavericks and I am impressed with everything about this computer .</text>
+    <aspectTerms>
+      <aspectTerm term="Mavericks" polarity="positive" from="25" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="94">
+    <text>Not as fast as I would have expect for an i5 .</text>
+    <aspectTerms>
+      <aspectTerm term="i5" polarity="negative" from="42" to="44"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="95">
+    <text>thanks for great service and shipping !</text>
+    <aspectTerms>
+      <aspectTerm term="service" polarity="positive" from="17" to="24"/>
+      <aspectTerm term="shipping" polarity="positive" from="29" to="37"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="96">
+    <text>The performance seems quite good , and built-in applications like iPhoto work great with my phone and camera .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="4" to="15"/>
+      <aspectTerm term="built-in applications" polarity="positive" from="39" to="60"/>
+      <aspectTerm term="iPhoto" polarity="positive" from="66" to="72"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="97">
+    <text>I did swap out the hard drive for a Samsung 830 SSD which I highly recommend .</text>
+    <aspectTerms>
+      <aspectTerm term="hard drive" polarity="neutral" from="19" to="29"/>
+      <aspectTerm term="Samsung 830 SSD" polarity="positive" from="36" to="51"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="98">
+    <text>Starts up in a hurry and everything is ready to go .</text>
+    <aspectTerms>
+      <aspectTerm term="Starts up" polarity="positive" from="0" to="9"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="99">
+    <text>Yes , that &#x27;s a good thing , but it &#x27;s made from aluminum that scratches easily .</text>
+    <aspectTerms>
+      <aspectTerm term="aluminum" polarity="negative" from="49" to="57"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="100">
+    <text>Quick and has built in virus control .</text>
+    <aspectTerms>
+      <aspectTerm term="built in virus control" polarity="positive" from="14" to="36"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="101">
+    <text>Took a long time trying to decide between one with retina display and one without .</text>
+    <aspectTerms>
+      <aspectTerm term="retina display" polarity="neutral" from="51" to="65"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="102">
+    <text>I was also informed that the components of the Mac Book were dirty .</text>
+    <aspectTerms>
+      <aspectTerm term="components" polarity="negative" from="29" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="103">
+    <text>the hardware problems have been so bad , i ca n&#x27;t wait till it completely dies in 3 years , TOPS !</text>
+    <aspectTerms>
+      <aspectTerm term="hardware" polarity="negative" from="4" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="104">
+    <text>It &#x27;s so nice that the battery last so long and that this machine has the snow lion !</text>
+    <aspectTerms>
+      <aspectTerm term="battery" polarity="positive" from="23" to="30"/>
+      <aspectTerm term="snow lion" polarity="positive" from="74" to="83"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="105">
+    <text>HOWEVER I chose two day shipping and it took over a week to arrive .</text>
+    <aspectTerms>
+      <aspectTerm term="shipping" polarity="negative" from="24" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="106">
+    <text>it &#x27;s exactly what i wanted , and it has all the new features and whatnot .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="positive" from="53" to="61"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="107">
+    <text>Can you buy any laptop that matches the quality of a MacBook ?</text>
+    <aspectTerms>
+      <aspectTerm term="quality" polarity="positive" from="40" to="47"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="108">
+    <text>It feels cheap , the keyboard is not very sensitive .</text>
+    <aspectTerms>
+      <aspectTerm term="keyboard" polarity="negative" from="21" to="29"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="109">
+    <text>Though please note that sometimes it crashes , and the sound quality isnt superb .</text>
+    <aspectTerms>
+      <aspectTerm term="sound quality" polarity="negative" from="55" to="68"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="110">
+    <text>It is very easy to navigate even for a novice .</text>
+    <aspectTerms>
+      <aspectTerm term="navigate" polarity="positive" from="19" to="27"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="111">
+    <text>Does everything I need it to , has a wonderful battery life and I could n&#x27;t be happier .</text>
+    <aspectTerms>
+      <aspectTerm term="battery life" polarity="positive" from="47" to="59"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="112">
+    <text>Great Performance and Quality .</text>
+    <aspectTerms>
+      <aspectTerm term="Performance" polarity="positive" from="6" to="17"/>
+      <aspectTerm term="Quality" polarity="positive" from="22" to="29"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="113">
+    <text>I used windows XP , windows Vista , and Windows 7 extensively .</text>
+    <aspectTerms>
+      <aspectTerm term="windows XP" polarity="neutral" from="7" to="17"/>
+      <aspectTerm term="windows Vista" polarity="neutral" from="20" to="33"/>
+      <aspectTerm term="Windows 7" polarity="neutral" from="40" to="49"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="114">
+    <text>I did add a SSD drive and memory</text>
+    <aspectTerms>
+      <aspectTerm term="SSD drive" polarity="neutral" from="12" to="21"/>
+      <aspectTerm term="memory" polarity="neutral" from="26" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="115">
+    <text>On start up it asks endless questions just so itune can sell you more of their products .</text>
+    <aspectTerms>
+      <aspectTerm term="start up" polarity="negative" from="3" to="11"/>
+      <aspectTerm term="itune" polarity="negative" from="46" to="51"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="116">
+    <text>I Have been a Pc user for a very long time now but I will get used to this new OS .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="neutral" from="79" to="81"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="117">
+    <text>One more thing , this mac does NOT come with restore disks and I am not sure if you can make them direct from the mac like you can with newer PC &#x27;s , also the charging cables are made of the same cheap material as the iPhone/iPod touch cables .</text>
+    <aspectTerms>
+      <aspectTerm term="restore disks" polarity="negative" from="45" to="58"/>
+      <aspectTerm term="charging cables" polarity="negative" from="159" to="174"/>
+      <aspectTerm term="material" polarity="negative" from="202" to="210"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="118">
+    <text>I bought it to my son who uses it for graphic design .</text>
+    <aspectTerms>
+      <aspectTerm term="graphic design" polarity="neutral" from="38" to="52"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="119">
+    <text>I never tried any external mics with that iMac .</text>
+    <aspectTerms>
+      <aspectTerm term="external mics" polarity="neutral" from="18" to="31"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="120">
+    <text>The new os is great on my macbook pro !</text>
+    <aspectTerms>
+      <aspectTerm term="os" polarity="positive" from="8" to="10"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="121">
+    <text>I have experienced no problems , works as anticipated .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="33" to="38"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="122">
+    <text>System is running great .</text>
+    <aspectTerms>
+      <aspectTerm term="System" polarity="positive" from="0" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="123">
+    <text>Easy to customize setting and even create your own bookmarks .</text>
+    <aspectTerms>
+      <aspectTerm term="customize setting" polarity="positive" from="8" to="25"/>
+      <aspectTerm term="create your own bookmarks" polarity="positive" from="35" to="60"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="124">
+    <text>The MAC Mini , wireless keyboard / mouse and a HDMI cable is all I need to get some real work done .</text>
+    <aspectTerms>
+      <aspectTerm term="wireless keyboard / mouse" polarity="neutral" from="15" to="40"/>
+      <aspectTerm term="HDMI cable" polarity="neutral" from="47" to="57"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="125">
+    <text>it has all the features that we expected and the price was good , working well so far .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="positive" from="15" to="23"/>
+      <aspectTerm term="price" polarity="positive" from="49" to="54"/>
+      <aspectTerm term="working" polarity="positive" from="66" to="73"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="126">
+    <text>I work as a designer and coder and I needed a new buddy to work with , not gaming .</text>
+    <aspectTerms>
+      <aspectTerm term="gaming" polarity="neutral" from="75" to="81"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="127">
+    <text>The new operating system makes this computer into a super iPad .</text>
+    <aspectTerms>
+      <aspectTerm term="operating system" polarity="positive" from="8" to="24"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="128">
+    <text>Easy to set up and go !</text>
+    <aspectTerms>
+      <aspectTerm term="set up" polarity="positive" from="8" to="14"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="129">
+    <text>I ca n&#x27;t believe how quiet the hard drive is and how quick this thing boots up .</text>
+    <aspectTerms>
+      <aspectTerm term="hard drive" polarity="positive" from="31" to="41"/>
+      <aspectTerm term="boots up" polarity="positive" from="70" to="78"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="130">
+    <text>The only issue came when I tried scanning to the mac .</text>
+    <aspectTerms>
+      <aspectTerm term="scanning" polarity="negative" from="33" to="41"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="131">
+    <text>I think this is about as good as it gets at anything close to this price point .</text>
+    <aspectTerms>
+      <aspectTerm term="price point" polarity="neutral" from="67" to="78"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="132">
+    <text>It &#x27;s just what we were looking for and it works great .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="43" to="48"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="133">
+    <text>It &#x27;s so quick and responsive that it makes working / surfing on a computer so much more pleasurable !</text>
+    <aspectTerms>
+      <aspectTerm term="working" polarity="positive" from="44" to="51"/>
+      <aspectTerm term="surfing" polarity="positive" from="54" to="61"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="134">
+    <text>It works fine , and all the software seems to run pretty well .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="3" to="8"/>
+      <aspectTerm term="software" polarity="positive" from="28" to="36"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="135">
+    <text>I &#x27;m using this computer for word processing , web browsing , some gaming , and I &#x27;m learning programming .</text>
+    <aspectTerms>
+      <aspectTerm term="word processing" polarity="neutral" from="29" to="44"/>
+      <aspectTerm term="web browsing" polarity="neutral" from="47" to="59"/>
+      <aspectTerm term="gaming" polarity="neutral" from="67" to="73"/>
+      <aspectTerm term="programming" polarity="neutral" from="94" to="105"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="136">
+    <text>My wife was so excited to open the box , but quickly came to see that it did not function as it should .</text>
+    <aspectTerms>
+      <aspectTerm term="function" polarity="negative" from="81" to="89"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="137">
+    <text>I wanted a computer that was quite , fast , and that had overall great performance .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="neutral" from="71" to="82"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="138">
+    <text>Apple &quot;Help&quot; is a mixed bag .</text>
+    <aspectTerms>
+      <aspectTerm term="Apple &quot;Help&quot;" polarity="negative" from="0" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="139">
+    <text>It suddenly can not work .</text>
+    <aspectTerms>
+      <aspectTerm term="work" polarity="negative" from="20" to="24"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="140">
+    <text>Harddrive was in poor condition , had to replace it .</text>
+    <aspectTerms>
+      <aspectTerm term="Harddrive" polarity="negative" from="0" to="9"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="141">
+    <text>The on/off switch is a bit obscure in the rear corner .</text>
+    <aspectTerms>
+      <aspectTerm term="on/off switch" polarity="negative" from="4" to="17"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="142">
+    <text>My only complaint is the total lack of instructions that come with the mac mini .</text>
+    <aspectTerms>
+      <aspectTerm term="instructions" polarity="negative" from="39" to="51"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="143">
+    <text>The only task that this computer would not be good enough for would be gaming , otherwise the integrated Intel 4000 graphics work well for other tasks .</text>
+    <aspectTerms>
+      <aspectTerm term="gaming" polarity="negative" from="71" to="77"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="144">
+    <text>I use it mostly for content creation -LRB- Audio , video , photo editing -RRB- and its reliable .</text>
+    <aspectTerms>
+      <aspectTerm term="content creation" polarity="positive" from="20" to="36"/>
+      <aspectTerm term="Audio" polarity="positive" from="43" to="48"/>
+      <aspectTerm term="video" polarity="positive" from="51" to="56"/>
+      <aspectTerm term="photo editing" polarity="positive" from="59" to="72"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="145">
+    <text>Screen is bright and gorgeous .</text>
+    <aspectTerms>
+      <aspectTerm term="Screen" polarity="positive" from="0" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="146">
+    <text>The only solution is to turn the brightness down , etc. .</text>
+    <aspectTerms>
+      <aspectTerm term="brightness" polarity="neutral" from="33" to="43"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="147">
+    <text>If you want more information on macs I suggest going to apple.com and heading towards the macbook page for more information on the applications .</text>
+    <aspectTerms>
+      <aspectTerm term="applications" polarity="neutral" from="131" to="143"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="148">
+    <text>It is robust , with a friendly use as all Apple products .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="31" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="149">
+    <text>It is fast and easy to use .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="23" to="26"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="150">
+    <text>And the fact that it comes with an i5 processor definitely speeds things up</text>
+    <aspectTerms>
+      <aspectTerm term="i5 processor" polarity="positive" from="35" to="47"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="151">
+    <text>I have been PC for years but this computer is intuitive and its built in features are a great help</text>
+    <aspectTerms>
+      <aspectTerm term="built in features" polarity="positive" from="64" to="81"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="152">
+    <text>Nice screen , keyboard works great !</text>
+    <aspectTerms>
+      <aspectTerm term="screen" polarity="positive" from="5" to="11"/>
+      <aspectTerm term="keyboard" polarity="positive" from="14" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="153">
+    <text>I was amazed at how fast the delivery was .</text>
+    <aspectTerms>
+      <aspectTerm term="delivery" polarity="positive" from="29" to="37"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="154">
+    <text>I &#x27;ve installed to it additional SSD and 16Gb RAM .</text>
+    <aspectTerms>
+      <aspectTerm term="SSD" polarity="neutral" from="33" to="36"/>
+      <aspectTerm term="16Gb RAM" polarity="neutral" from="41" to="49"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="155">
+    <text>The memory was gone and it was not able to be used .</text>
+    <aspectTerms>
+      <aspectTerm term="memory" polarity="negative" from="4" to="10"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="156">
+    <text>It works great and I am so happy I bought it .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="3" to="8"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="157">
+    <text>I like the design and ease of use with the keyboard , plenty of ports .</text>
+    <aspectTerms>
+      <aspectTerm term="design" polarity="positive" from="11" to="17"/>
+      <aspectTerm term="keyboard" polarity="positive" from="43" to="51"/>
+      <aspectTerm term="ports" polarity="positive" from="64" to="69"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="158">
+    <text>it definitely beats my old mac and the service was great .</text>
+    <aspectTerms>
+      <aspectTerm term="service" polarity="positive" from="39" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="159">
+    <text>Web browsing is very quick with Safari browser .</text>
+    <aspectTerms>
+      <aspectTerm term="Web browsing" polarity="positive" from="0" to="12"/>
+      <aspectTerm term="Safari browser" polarity="positive" from="32" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="160">
+    <text>I like the lighted screen at night .</text>
+    <aspectTerms>
+      <aspectTerm term="lighted screen" polarity="positive" from="11" to="25"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="161">
+    <text>It is really easy to use and it is quick to start up .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="21" to="24"/>
+      <aspectTerm term="start up" polarity="positive" from="44" to="52"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="162">
+    <text>I &#x27;ve lived with the crashes and slow operation and restarts .</text>
+    <aspectTerms>
+      <aspectTerm term="operation" polarity="negative" from="38" to="47"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="163">
+    <text>USB3 Peripherals are noticably less expensive than the ThunderBolt ones .</text>
+    <aspectTerms>
+      <aspectTerm term="USB3 Peripherals" polarity="positive" from="0" to="16"/>
+      <aspectTerm term="ThunderBolt" polarity="negative" from="55" to="66"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="164">
+    <text>And mine had broke but I sent it in under warranty - no problems .</text>
+    <aspectTerms>
+      <aspectTerm term="warranty" polarity="positive" from="42" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="165">
+    <text>It &#x27;s fast , light , and is perfect for media editing , which is mostly why I bought it in the first place .</text>
+    <aspectTerms>
+      <aspectTerm term="media editing" polarity="positive" from="40" to="53"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="166">
+    <text>The battery lasts as advertised -LRB- give or take 15-20 minutes -RRB- , and the entire user experience is very elegant .</text>
+    <aspectTerms>
+      <aspectTerm term="battery" polarity="positive" from="4" to="11"/>
+      <aspectTerm term="user experience" polarity="positive" from="88" to="103"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="167">
+    <text>Thanks for the fast shipment and great price .</text>
+    <aspectTerms>
+      <aspectTerm term="shipment" polarity="positive" from="20" to="28"/>
+      <aspectTerm term="price" polarity="positive" from="39" to="44"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="168">
+    <text>! Excelent performance , usability , presentation and time response .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="11" to="22"/>
+      <aspectTerm term="usability" polarity="positive" from="25" to="34"/>
+      <aspectTerm term="presentation" polarity="positive" from="37" to="49"/>
+      <aspectTerm term="time response" polarity="positive" from="54" to="67"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="169">
+    <text>The smaller size was a bonus because of space restrictions .</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="positive" from="12" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="170">
+    <text>I blame the Mac OS .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac OS" polarity="negative" from="12" to="18"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="171">
+    <text>In fact I still use many Legacy programs -LRB- Appleworks , FileMaker Pro , Quicken , Photoshop etc -RRB- !</text>
+    <aspectTerms>
+      <aspectTerm term="Legacy programs" polarity="neutral" from="25" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="172">
+    <text>In fact I still use manyLegacy programs -LRB- Appleworks , FileMaker Pro , Quicken , Photoshop etc -RRB- !</text>
+    <aspectTerms>
+      <aspectTerm term="Appleworks" polarity="neutral" from="46" to="56"/>
+      <aspectTerm term="FileMaker Pro" polarity="neutral" from="59" to="72"/>
+      <aspectTerm term="Quicken" polarity="neutral" from="75" to="82"/>
+      <aspectTerm term="Photoshop" polarity="neutral" from="85" to="94"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="173">
+    <text>I like the operating system .</text>
+    <aspectTerms>
+      <aspectTerm term="operating system" polarity="positive" from="11" to="27"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="174">
+    <text>I love the form factor .</text>
+    <aspectTerms>
+      <aspectTerm term="form factor" polarity="positive" from="11" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="175">
+    <text>It &#x27;s fast at loading the internet .</text>
+    <aspectTerms>
+      <aspectTerm term="loading the internet" polarity="positive" from="14" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="176">
+    <text>So much faster and sleeker looking .</text>
+    <aspectTerms>
+      <aspectTerm term="looking" polarity="positive" from="27" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="177">
+    <text>Unfortunately , it runs XP and Microsoft is dropping support next April .</text>
+    <aspectTerms>
+      <aspectTerm term="XP" polarity="neutral" from="24" to="26"/>
+      <aspectTerm term="support" polarity="negative" from="53" to="60"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="178">
+    <text>First off , I really do like my MBP ... once used to the OS it is pretty easy to get around , and the overall build is great ... eg the keyboard is one of the best to type on .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="positive" from="57" to="59"/>
+      <aspectTerm term="overall build" polarity="positive" from="102" to="115"/>
+      <aspectTerm term="keyboard" polarity="positive" from="136" to="144"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="179">
+    <text>It is made of such solid construction and since I have never had a Mac using my iPhone helped me get used to the system a bit .</text>
+    <aspectTerms>
+      <aspectTerm term="construction" polarity="positive" from="25" to="37"/>
+      <aspectTerm term="system" polarity="neutral" from="113" to="119"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="180">
+    <text>Very nice unibody construction .</text>
+    <aspectTerms>
+      <aspectTerm term="unibody construction" polarity="positive" from="10" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="181">
+    <text>This Macbook Pro is fast , powerful , and runs super quiet and cool .</text>
+    <aspectTerms>
+      <aspectTerm term="runs" polarity="positive" from="42" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="182">
+    <text>It &#x27;s ok but does n&#x27;t have a disk drive which I did n&#x27;t know until after I bought it .</text>
+    <aspectTerms>
+      <aspectTerm term="disk drive" polarity="neutral" from="29" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="183">
+    <text>There is no HDMI receptacle , nor is there an SD card slot located anywhere on the device .</text>
+    <aspectTerms>
+      <aspectTerm term="HDMI receptacle" polarity="neutral" from="12" to="27"/>
+      <aspectTerm term="SD card slot" polarity="neutral" from="46" to="58"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="184">
+    <text>It came in brand new and works perfectly .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="25" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="185">
+    <text>It should n&#x27;t happen like that , I do n&#x27;t have any design app open or anything .</text>
+    <aspectTerms>
+      <aspectTerm term="design app" polarity="neutral" from="51" to="61"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="186">
+    <text>MY TRACKPAD IS NOT WORKING .</text>
+    <aspectTerms>
+      <aspectTerm term="TRACKPAD" polarity="negative" from="3" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="187">
+    <text>It looks and feels solid , with a flawless finish .</text>
+    <aspectTerms>
+      <aspectTerm term="finish" polarity="positive" from="43" to="49"/>
+      <aspectTerm term="looks" polarity="positive" from="3" to="8"/>
+      <aspectTerm term="feels" polarity="positive" from="13" to="18"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="188">
+    <text>Price was higher when purchased on MAC when compared to price showing on PC when I bought this product .</text>
+    <aspectTerms>
+      <aspectTerm term="Price" polarity="negative" from="0" to="5"/>
+      <aspectTerm term="price" polarity="positive" from="56" to="61"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="189">
+    <text>Then the system would many times not power down without a forced power-off .</text>
+    <aspectTerms>
+      <aspectTerm term="system" polarity="negative" from="9" to="15"/>
+      <aspectTerm term="power down" polarity="negative" from="37" to="47"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="190">
+    <text>The configuration is perfect for my needs .</text>
+    <aspectTerms>
+      <aspectTerm term="configuration" polarity="positive" from="4" to="17"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="191">
+    <text>and the speakers is the worst ever .</text>
+    <aspectTerms>
+      <aspectTerm term="speakers" polarity="negative" from="8" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="192">
+    <text>Its the best , its got the looks , super easy to use and love all you can do with the trackpad ! . .</text>
+    <aspectTerms>
+      <aspectTerm term="looks" polarity="positive" from="27" to="32"/>
+      <aspectTerm term="use" polarity="positive" from="49" to="52"/>
+      <aspectTerm term="trackpad" polarity="positive" from="86" to="94"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="193">
+    <text>Web surfuring is smooth and seamless .</text>
+    <aspectTerms>
+      <aspectTerm term="Web surfuring" polarity="positive" from="0" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="194">
+    <text>I &#x27;m overall pleased with the interface and the portability of this product .</text>
+    <aspectTerms>
+      <aspectTerm term="interface" polarity="positive" from="30" to="39"/>
+      <aspectTerm term="portability" polarity="positive" from="48" to="59"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="195">
+    <text>This item is a beautiful piece , it works well , it is easy to carry and handle .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="36" to="41"/>
+      <aspectTerm term="carry" polarity="positive" from="63" to="68"/>
+      <aspectTerm term="handle" polarity="positive" from="73" to="79"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="196">
+    <text>It was also suffering from hardware -LRB- keyboard -RRB- issues , relatively slow performance and shortening battery lifetime .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="negative" from="82" to="93"/>
+      <aspectTerm term="battery lifetime" polarity="negative" from="109" to="125"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="197">
+    <text>It was also suffering from hardware (keyboard) issues , relatively slow performance and shortening battery lifetime .</text>
+    <aspectTerms>
+      <aspectTerm term="hardware (keyboard)" polarity="negative" from="27" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="198">
+    <text>Runs good and does the job , ca n&#x27;t complain about that !</text>
+    <aspectTerms>
+      <aspectTerm term="Runs" polarity="positive" from="0" to="4"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="199">
+    <text>It &#x27;s silent and has a very small footprint on my desk .</text>
+    <aspectTerms>
+      <aspectTerm term="footprint" polarity="positive" from="34" to="43"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="200">
+    <text>The exterior is absolutely gorgeous .</text>
+    <aspectTerms>
+      <aspectTerm term="exterior" polarity="positive" from="4" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="201">
+    <text>It has a very high performance , just for what I needed for .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="19" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="202">
+    <text>Apple is aware of this issue and this is either old stock or a defective design involving the intel 4000 graphics chipset .</text>
+    <aspectTerms>
+      <aspectTerm term="intel 4000 graphics chipset" polarity="neutral" from="94" to="121"/>
+      <aspectTerm term="design" polarity="neutral" from="73" to="79"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="203">
+    <text>OSX Mountain Lion soon to upgrade to Mavericks .</text>
+    <aspectTerms>
+      <aspectTerm term="OSX Mountain Lion" polarity="neutral" from="0" to="17"/>
+      <aspectTerm term="Mavericks" polarity="neutral" from="37" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="204">
+    <text>I just bought the new MacBook Pro , the 13 &#x27;&#x27; model , and I ca n&#x27;t believe Apple keeps making the same mistake with regard to USB ports .</text>
+    <aspectTerms>
+      <aspectTerm term="USB ports" polarity="negative" from="126" to="135"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="205">
+    <text>It wakes in less than a second when I open the lid .</text>
+    <aspectTerms>
+      <aspectTerm term="lid" polarity="neutral" from="47" to="50"/>
+      <aspectTerm term="wakes" polarity="positive" from="3" to="8"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="206">
+    <text>It is the perfect size and speed for me .</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="positive" from="18" to="22"/>
+      <aspectTerm term="speed" polarity="positive" from="27" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="207">
+    <text>THE CUSTOMER SERVICE IS TERRIFIC !!</text>
+    <aspectTerms>
+      <aspectTerm term="CUSTOMER SERVICE" polarity="positive" from="4" to="20"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="208">
+    <text>My last laptop was a 17 &#x27;&#x27; ASUS gaming machine , which performed admirably , but having since built my own desktop and really settling into the college life , I found myself wanting something smaller and less cumbersome , not to mention that the ASUS had been slowly developing problems ever since I bought it about 4 years ago .</text>
+    <aspectTerms>
+      <aspectTerm term="performed" polarity="positive" from="55" to="64"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="209">
+    <text>However , it did not have any scratches , ZERO battery cycle count -LRB- pretty surprised -RRB- , and all the hardware seemed to be working perfectly .</text>
+    <aspectTerms>
+      <aspectTerm term="battery cycle count" polarity="positive" from="47" to="66"/>
+      <aspectTerm term="hardware" polarity="positive" from="110" to="118"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="210">
+    <text>After fumbling around with the OS I started searching the internet for a fix and found a number of forums on fixing the issue .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="negative" from="31" to="33"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="211">
+    <text>And as for all the fancy finger swipes -- I just gave up and attached a mouse .</text>
+    <aspectTerms>
+      <aspectTerm term="finger swipes" polarity="negative" from="25" to="38"/>
+      <aspectTerm term="mouse" polarity="neutral" from="72" to="77"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="212">
+    <text>I needed a laptop with big storage , a nice screen and fast so I can photoshop without any problem .</text>
+    <aspectTerms>
+      <aspectTerm term="storage" polarity="neutral" from="27" to="34"/>
+      <aspectTerm term="screen" polarity="neutral" from="44" to="50"/>
+      <aspectTerm term="photoshop" polarity="neutral" from="69" to="78"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="213">
+    <text>I like coming back to Mac OS but this laptop is lacking in speaker quality compared to my $ 400 old HP laptop .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac OS" polarity="positive" from="22" to="28"/>
+      <aspectTerm term="speaker quality" polarity="negative" from="59" to="74"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="214">
+    <text>Shipped very quickly and safely .</text>
+    <aspectTerms>
+      <aspectTerm term="Shipped" polarity="positive" from="0" to="7"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="215">
+    <text>The thunderbolt port is awesome !</text>
+    <aspectTerms>
+      <aspectTerm term="thunderbolt port" polarity="positive" from="4" to="20"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="216">
+    <text>The performance is definitely superior to any computer I &#x27;ve ever put my hands on .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="4" to="15"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="217">
+    <text>It &#x27;s great for streaming video and other entertainment uses .</text>
+    <aspectTerms>
+      <aspectTerm term="streaming video" polarity="positive" from="16" to="31"/>
+      <aspectTerm term="entertainment uses" polarity="positive" from="42" to="60"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="218">
+    <text>I like the design and its features but there are somethings I think needs to be improved .</text>
+    <aspectTerms>
+      <aspectTerm term="design" polarity="positive" from="11" to="17"/>
+      <aspectTerm term="features" polarity="positive" from="26" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="219">
+    <text>There were small problems with Mac office .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac office" polarity="negative" from="31" to="41"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="220">
+    <text>I understand I should call Apple Tech Support about any variables -LRB- which is my purpose of writing this con -RRB- as variables could be a bigger future problem .</text>
+    <aspectTerms>
+      <aspectTerm term="Apple Tech Support" polarity="neutral" from="27" to="45"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="221">
+    <text>I ordered my 2012 mac mini after being disappointed with spec of the new 27 &#x27;&#x27; Imacs .</text>
+    <aspectTerms>
+      <aspectTerm term="spec" polarity="negative" from="57" to="61"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="222">
+    <text>It still works and it &#x27;s extremely user friendly , so I would recommend it for new computer user and also for those who are just looking for a more efficient way to do things</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="9" to="14"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="223">
+    <text>Its fast , easy to use and it looks great .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="19" to="22"/>
+      <aspectTerm term="looks" polarity="positive" from="30" to="35"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="224">
+    <text>-LRB- but Office can be purchased -RRB- IF I ever need a laptop again I am for sure purchasing another Toshiba !!</text>
+    <aspectTerms>
+      <aspectTerm term="Office" polarity="neutral" from="10" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="225">
+    <text>I have n&#x27;t tried the one with retina display ... Maybe in the future .</text>
+    <aspectTerms>
+      <aspectTerm term="retina display" polarity="neutral" from="30" to="44"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="226">
+    <text>Performance is much much better on the Pro , especially if you install an SSD on it .</text>
+    <aspectTerms>
+      <aspectTerm term="Performance" polarity="positive" from="0" to="11"/>
+      <aspectTerm term="SSD" polarity="positive" from="74" to="77"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="227">
+    <text>Note , however , that any existing MagSafe accessories you have will not work with the MagSafe 2 connection .</text>
+    <aspectTerms>
+      <aspectTerm term="MagSafe accessories" polarity="neutral" from="35" to="54"/>
+      <aspectTerm term="MagSafe 2 connection" polarity="negative" from="87" to="107"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="228">
+    <text>The only thing I dislike is the touchpad , alot of the times its unresponsive and does things I dont want it too , I would recommend using a mouse with it .</text>
+    <aspectTerms>
+      <aspectTerm term="touchpad" polarity="negative" from="32" to="40"/>
+      <aspectTerm term="mouse" polarity="neutral" from="141" to="146"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="229">
+    <text>The Mac mini is about 8x smaller than my old computer which is a huge bonus and runs very quiet , actually the fans are n&#x27;t audible unlike my old pc</text>
+    <aspectTerms>
+      <aspectTerm term="runs" polarity="positive" from="80" to="84"/>
+      <aspectTerm term="fans" polarity="positive" from="111" to="115"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="230">
+    <text>MAYBE The Mac OS improvement were not The product they Want to offer .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac OS" polarity="negative" from="10" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="231">
+    <text>I thought the transition would be difficult at best and would take some time to fully familiarize myself with the new Mac ecosystem .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac ecosystem" polarity="neutral" from="118" to="131"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="232">
+    <text>It &#x27;s absolutely wonderful and worth the price !</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="41" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="233">
+    <text>I am please with the products ease of use ; out of the box ready ; appearance and functionality .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="38" to="41"/>
+      <aspectTerm term="appearance" polarity="positive" from="67" to="77"/>
+      <aspectTerm term="functionality" polarity="positive" from="82" to="95"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="234">
+    <text>Perfect for all my graphic design classes I &#x27;m taking this year in college : - -RRB-</text>
+    <aspectTerms>
+      <aspectTerm term="graphic design" polarity="positive" from="19" to="33"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="235">
+    <text>I will not be using that slot again .</text>
+    <aspectTerms>
+      <aspectTerm term="slot" polarity="negative" from="25" to="29"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="236">
+    <text>The OS is fast and fluid , everything is organized and it &#x27;s just beautiful .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="positive" from="4" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="237">
+    <text>They are simpler to use .</text>
+    <aspectTerms>
+      <aspectTerm term="use" polarity="positive" from="20" to="23"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="238">
+    <text>! so nice . . stable . . fast . . now i got my SSD !</text>
+    <aspectTerms>
+      <aspectTerm term="SSD" polarity="positive" from="47" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="239">
+    <text>Also , in using the built-in camera , my voice recording for my vlog sounds like the interplanetary transmissions in the `` Star Wars &#x27;&#x27; saga .</text>
+    <aspectTerms>
+      <aspectTerm term="built-in camera" polarity="neutral" from="20" to="35"/>
+      <aspectTerm term="voice recording" polarity="negative" from="41" to="56"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="240">
+    <text>I love the quick start up .</text>
+    <aspectTerms>
+      <aspectTerm term="start up" polarity="positive" from="17" to="25"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="241">
+    <text>You just can not beat the functionality of an Apple device .</text>
+    <aspectTerms>
+      <aspectTerm term="functionality" polarity="positive" from="26" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="242">
+    <text>Yet my mac continues to function properly .</text>
+    <aspectTerms>
+      <aspectTerm term="function" polarity="positive" from="24" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="243">
+    <text>Graphics are much improved .</text>
+    <aspectTerms>
+      <aspectTerm term="Graphics" polarity="positive" from="0" to="8"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="244">
+    <text>Here are the things that made me confident with my purchase : Build Quality - Seriously , you ca n&#x27;t beat a unibody construction .</text>
+    <aspectTerms>
+      <aspectTerm term="Build Quality" polarity="positive" from="62" to="75"/>
+      <aspectTerm term="unibody construction" polarity="positive" from="108" to="128"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="245">
+    <text>It provides much more flexibility for connectivity .</text>
+    <aspectTerms>
+      <aspectTerm term="flexibility for connectivity" polarity="positive" from="22" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="246">
+    <text>I want the portability of a tablet , without the limitations of a tablet and that &#x27;s where this laptop comes into play .</text>
+    <aspectTerms>
+      <aspectTerm term="portability" polarity="positive" from="11" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="247">
+    <text>Mac tutorials do help .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac tutorials" polarity="positive" from="0" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="248">
+    <text>The technical support was not helpful as well .</text>
+    <aspectTerms>
+      <aspectTerm term="technical support" polarity="negative" from="4" to="21"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="249">
+    <text>I got the new adapter and there was no change .</text>
+    <aspectTerms>
+      <aspectTerm term="adapter" polarity="neutral" from="14" to="21"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="250">
+    <text>so i called technical support .</text>
+    <aspectTerms>
+      <aspectTerm term="technical support" polarity="neutral" from="12" to="29"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="251">
+    <text>Came with iPhoto and garage band already loaded .</text>
+    <aspectTerms>
+      <aspectTerm term="iPhoto" polarity="neutral" from="10" to="16"/>
+      <aspectTerm term="garage band" polarity="neutral" from="21" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="252">
+    <text>Logic board utterly fried , cried , and laid down and died .</text>
+    <aspectTerms>
+      <aspectTerm term="Logic board" polarity="positive" from="0" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="253">
+    <text>The sound was crappy even when you turn up the volume still the same results .</text>
+    <aspectTerms>
+      <aspectTerm term="sound" polarity="negative" from="4" to="9"/>
+      <aspectTerm term="volume" polarity="negative" from="47" to="53"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="254">
+    <text>OSX Lion is a great performer . . extremely fast and reliable .</text>
+    <aspectTerms>
+      <aspectTerm term="OSX Lion" polarity="positive" from="0" to="8"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="255">
+    <text>Having heard from friends and family about how reliable a Mac product is , I never expected to have an application crash within the first month , but I did .</text>
+    <aspectTerms>
+      <aspectTerm term="application" polarity="negative" from="103" to="114"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="256">
+    <text>The Macbook pro &#x27;s physical form is wonderful .</text>
+    <aspectTerms>
+      <aspectTerm term="physical form" polarity="positive" from="19" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="257">
+    <text>The Mini &#x27;s body has n&#x27;t changed since late 2010 - and for a good reason .</text>
+    <aspectTerms>
+      <aspectTerm term="body" polarity="positive" from="12" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="258">
+    <text>The unibody construction really does feel lot more solid than Apple &#x27;s previous laptops .</text>
+    <aspectTerms>
+      <aspectTerm term="unibody construction" polarity="positive" from="4" to="24"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="259">
+    <text>3D rendering slows it down considerably .</text>
+    <aspectTerms>
+      <aspectTerm term="3D rendering" polarity="negative" from="0" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="260">
+    <text>Got this Mac Mini with OS X Mountain Lion for my wife .</text>
+    <aspectTerms>
+      <aspectTerm term="OS X Mountain Lion" polarity="neutral" from="23" to="41"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="261">
+    <text>fast , great screen , beautiful apps for a laptop ; priced at 1100 on the apple website ; amazon had it for 1098 + tax - plus i had a 10 % off coupon from amazon-cost me 998 plus tax - 1070 - OTD !</text>
+    <aspectTerms>
+      <aspectTerm term="screen" polarity="positive" from="13" to="19"/>
+      <aspectTerm term="apps" polarity="positive" from="32" to="36"/>
+      <aspectTerm term="priced" polarity="neutral" from="52" to="58"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="262">
+    <text>fast , great screen , beautiful apps for a laptop ; priced at 1100 on the apple website ; amazon had it for 1098 + tax - plus i had a 10 % off coupon from amazon - cost me 998 plus tax - 1070 - OTD !</text>
+    <aspectTerms>
+      <aspectTerm term="cost" polarity="neutral" from="164" to="168"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="263">
+    <text>12.44 seconds to boot .</text>
+    <aspectTerms>
+      <aspectTerm term="boot" polarity="neutral" from="17" to="21"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="264">
+    <text>All the ports are much needed since this is my main computer .</text>
+    <aspectTerms>
+      <aspectTerm term="ports" polarity="neutral" from="8" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="265">
+    <text>The Like New condition of the iMac MC309LL/A on Amazon is at $ 900 + level only , and it is a Quad-Core 2.5 GHz CPU -LRB- similar to the $ 799 Mini -RRB- , with Radeon HD 6750M 512MB graphic card -LRB- this mini is integrated Intel 4000 card -RRB- , and it even comes with wireless Apple Keyboard and Mouse , all put together in neat and nice package .</text>
+    <aspectTerms>
+      <aspectTerm term="Quad-Core 2.5 GHz CPU" polarity="neutral" from="94" to="115"/>
+      <aspectTerm term="Radeon HD 6750M 512MB graphic card" polarity="neutral" from="161" to="195"/>
+      <aspectTerm term="integrated Intel 4000 card" polarity="neutral" from="215" to="241"/>
+      <aspectTerm term="wireless Apple Keyboard and Mouse" polarity="neutral" from="273" to="306"/>
+      <aspectTerm term="package" polarity="positive" from="343" to="350"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="266">
+    <text>Put a cover on it and is a little better but that is my only complaint .</text>
+    <aspectTerms>
+      <aspectTerm term="cover" polarity="neutral" from="6" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="267">
+    <text>Within a few hours I was using the gestures unconsciously .</text>
+    <aspectTerms>
+      <aspectTerm term="gestures" polarity="positive" from="35" to="43"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="268">
+    <text>This mac does come with an extender cable and I &#x27;m using mine right now hoping the cable will stay nice for the many years I plan on using this mac .</text>
+    <aspectTerms>
+      <aspectTerm term="extender cable" polarity="neutral" from="27" to="41"/>
+      <aspectTerm term="cable" polarity="positive" from="83" to="88"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="269">
+    <text>The 2.9ghz dual-core i7 chip really out does itself .</text>
+    <aspectTerms>
+      <aspectTerm term="2.9ghz dual-core i7 chip" polarity="positive" from="4" to="28"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="270">
+    <text>It is pretty snappy and starts up in about 30 seconds which is good enough for me .</text>
+    <aspectTerms>
+      <aspectTerm term="starts up" polarity="positive" from="24" to="33"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="271">
+    <text>Not sure on Windows 8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="neutral" from="12" to="21"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="272">
+    <text>My one complaint is that there was no internal CD drive .</text>
+    <aspectTerms>
+      <aspectTerm term="internal CD drive" polarity="negative" from="38" to="55"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="273">
+    <text>This newer netbook has no hard drive or network lights .</text>
+    <aspectTerms>
+      <aspectTerm term="hard drive" polarity="neutral" from="26" to="36"/>
+      <aspectTerm term="network lights" polarity="neutral" from="40" to="54"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="274">
+    <text>I was having a though time deciding between the 13 &#x27;&#x27; MacBook Air or the MacBook Pro 13 &#x27;&#x27; -LRB- Both baseline models , priced at 1,200 $ retail -RRB-</text>
+    <aspectTerms>
+      <aspectTerm term="priced" polarity="neutral" from="120" to="126"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="275">
+    <text>Not too expense and has enough storage for most users and many ports .</text>
+    <aspectTerms>
+      <aspectTerm term="storage" polarity="positive" from="31" to="38"/>
+      <aspectTerm term="ports" polarity="positive" from="63" to="68"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="276">
+    <text>The audio volume is quite low and virtually unusable in a room with any background activity .</text>
+    <aspectTerms>
+      <aspectTerm term="audio volume" polarity="negative" from="4" to="16"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="277">
+    <text>It is lightweight and the perfect size to carry to class .</text>
+    <aspectTerms>
+      <aspectTerm term="size" polarity="positive" from="34" to="38"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="278">
+    <text>I was given a demonstration of Windows 8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 8" polarity="neutral" from="31" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="279">
+    <text>The MBP is beautiful has many wonderful capabilities .</text>
+    <aspectTerms>
+      <aspectTerm term="capabilities" polarity="positive" from="40" to="52"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="280">
+    <text>I thought that it will be fine , if i do some settings .</text>
+    <aspectTerms>
+      <aspectTerm term="settings" polarity="neutral" from="46" to="54"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="281">
+    <text>Runs very smoothly .</text>
+    <aspectTerms>
+      <aspectTerm term="Runs" polarity="positive" from="0" to="4"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="282">
+    <text>Boot-up slowed significantly after all Windows updates were installed .</text>
+    <aspectTerms>
+      <aspectTerm term="Boot-up" polarity="negative" from="0" to="7"/>
+      <aspectTerm term="Windows updates" polarity="negative" from="39" to="54"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="283">
+    <text>More likely it will require replacing the logic board once they admit they have a problem and come up with a solution .</text>
+    <aspectTerms>
+      <aspectTerm term="logic board" polarity="negative" from="42" to="53"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="284">
+    <text>It was important that it was powerful enough to do all of the tasks he needed on the internet , word processing , graphic design and gaming .</text>
+    <aspectTerms>
+      <aspectTerm term="internet" polarity="positive" from="85" to="93"/>
+      <aspectTerm term="word processing" polarity="positive" from="96" to="111"/>
+      <aspectTerm term="graphic design" polarity="positive" from="114" to="128"/>
+      <aspectTerm term="gaming" polarity="positive" from="133" to="139"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="285">
+    <text>I like the Mini Mac it was easy to setup and install , but I am learning as I go and could use a tutorial to learn how to use some of the features I was use to on the PC especially the right mouse click menu .</text>
+    <aspectTerms>
+      <aspectTerm term="setup" polarity="positive" from="35" to="40"/>
+      <aspectTerm term="install" polarity="positive" from="45" to="52"/>
+      <aspectTerm term="tutorial" polarity="neutral" from="97" to="105"/>
+      <aspectTerm term="features" polarity="neutral" from="138" to="146"/>
+      <aspectTerm term="right mouse click menu" polarity="neutral" from="185" to="207"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="286">
+    <text>Runs real quick .</text>
+    <aspectTerms>
+      <aspectTerm term="Runs" polarity="positive" from="0" to="4"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="287">
+    <text>Buy the separate RAM memory and you will have a rocket !</text>
+    <aspectTerms>
+      <aspectTerm term="RAM memory" polarity="positive" from="17" to="27"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="288">
+    <text>Since the machine &#x27;s slim profile is critical to me , that was a problem .</text>
+    <aspectTerms>
+      <aspectTerm term="profile" polarity="negative" from="26" to="33"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="289">
+    <text>WiFi capability , disk drive and multiple USB ports to connect scale and printers was all that was required .</text>
+    <aspectTerms>
+      <aspectTerm term="disk drive" polarity="positive" from="18" to="28"/>
+      <aspectTerm term="USB ports" polarity="positive" from="42" to="51"/>
+      <aspectTerm term="WiFi capability" polarity="positive" from="0" to="15"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="290">
+    <text>The SD card reader is slightly recessed and upside down -LRB- the nail slot on the card can not be accessed -RRB- , if this was a self ejecting slot this would not be an issue , but its not .</text>
+    <aspectTerms>
+      <aspectTerm term="SD card reader" polarity="negative" from="4" to="18"/>
+      <aspectTerm term="nail slot on the card" polarity="negative" from="66" to="87"/>
+      <aspectTerm term="slot" polarity="negative" from="144" to="148"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="291">
+    <text>Soft touch , anodized aluminum with laser cut precision and no flaws .</text>
+    <aspectTerms>
+      <aspectTerm term="touch" polarity="positive" from="5" to="10"/>
+      <aspectTerm term="anodized aluminum" polarity="positive" from="13" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="292">
+    <text>Simple details , crafted aluminium and real glass make this laptop blow away the other plastic ridden , bulky sticker filled laptops .</text>
+    <aspectTerms>
+      <aspectTerm term="aluminium" polarity="positive" from="25" to="34"/>
+      <aspectTerm term="glass" polarity="positive" from="44" to="49"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="293">
+    <text>First of all yes this is a mac and it has that nice brushed aluminum .</text>
+    <aspectTerms>
+      <aspectTerm term="aluminum" polarity="positive" from="60" to="68"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="294">
+    <text>After all was said and done , I essentially used that $ 450 savings to buy 16GB of RAM , TWO Seagate Momentus XT hybrid drives and an OWC upgrade kit to install the second hard drive .</text>
+    <aspectTerms>
+      <aspectTerm term="16GB of RAM" polarity="neutral" from="75" to="86"/>
+      <aspectTerm term="Seagate Momentus XT hybrid drives" polarity="neutral" from="93" to="126"/>
+      <aspectTerm term="OWC upgrade kit" polarity="neutral" from="134" to="149"/>
+      <aspectTerm term="hard drive" polarity="neutral" from="172" to="182"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="295">
+    <text>The Dell Inspiron is fast and has a number pad on the keyboard , which I miss on my Apple laptops .</text>
+    <aspectTerms>
+      <aspectTerm term="number pad on the keyboard" polarity="positive" from="36" to="62"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="296">
+    <text>I was concerned that the downgrade to the regular hard drive would make it unacceptably slow but I need not have worried - this machine is the fastest I have ever owned ...</text>
+    <aspectTerms>
+      <aspectTerm term="regular hard drive" polarity="positive" from="42" to="60"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="297">
+    <text>This one still has the CD slot .</text>
+    <aspectTerms>
+      <aspectTerm term="CD slot" polarity="neutral" from="23" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="298">
+    <text>No HDMI port .</text>
+    <aspectTerms>
+      <aspectTerm term="HDMI port" polarity="neutral" from="3" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="299">
+    <text>I had to install Mountain Lion and it took a good two hours .</text>
+    <aspectTerms>
+      <aspectTerm term="install Mountain Lion" polarity="negative" from="9" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="300">
+    <text>Customization on mac is impossible .</text>
+    <aspectTerms>
+      <aspectTerm term="Customization" polarity="negative" from="0" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="301">
+    <text>I am replacing the HD with a Micron SSD soon .</text>
+    <aspectTerms>
+      <aspectTerm term="HD" polarity="neutral" from="19" to="21"/>
+      <aspectTerm term="Micron SSD" polarity="neutral" from="29" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="302">
+    <text>Plus two finger clicking as a replacement for the right click button is surprisingly intuitive .</text>
+    <aspectTerms>
+      <aspectTerm term="two finger clicking" polarity="positive" from="5" to="24"/>
+      <aspectTerm term="right click button" polarity="neutral" from="50" to="68"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="303">
+    <text>The SuperDrive is quiet .</text>
+    <aspectTerms>
+      <aspectTerm term="SuperDrive" polarity="positive" from="4" to="14"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="304">
+    <text>The power plug has to be connected to the power adaptor to charge the battery but wo n&#x27;t stay connected .</text>
+    <aspectTerms>
+      <aspectTerm term="power plug" polarity="negative" from="4" to="14"/>
+      <aspectTerm term="power adaptor" polarity="neutral" from="42" to="55"/>
+      <aspectTerm term="battery" polarity="neutral" from="70" to="77"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="305">
+    <text>The battery was completely dead , in fact it had grown about a quarter inch thick lump on the underside .</text>
+    <aspectTerms>
+      <aspectTerm term="battery" polarity="negative" from="4" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="306">
+    <text>if yo like practicality this is the laptop for you .</text>
+    <aspectTerms>
+      <aspectTerm term="practicality" polarity="positive" from="11" to="23"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="307">
+    <text>The OS is great .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="positive" from="4" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="308">
+    <text>I tried several monitors and several HDMI cables and this was the case each time .</text>
+    <aspectTerms>
+      <aspectTerm term="monitors" polarity="neutral" from="16" to="24"/>
+      <aspectTerm term="HDMI cables" polarity="neutral" from="37" to="48"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="309">
+    <text>CONS : Price is a bit ridiculous , kinda heavy .</text>
+    <aspectTerms>
+      <aspectTerm term="Price" polarity="negative" from="7" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="310">
+    <text>The troubleshooting said it was the AC adaptor so we ordered a new one .</text>
+    <aspectTerms>
+      <aspectTerm term="AC adaptor" polarity="neutral" from="36" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="311">
+    <text>Fan only comes on when you are playing a game .</text>
+    <aspectTerms>
+      <aspectTerm term="Fan" polarity="neutral" from="0" to="3"/>
+      <aspectTerm term="playing a game" polarity="neutral" from="31" to="45"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="312">
+    <text>Which it did not have , only 3 USB 2 ports .</text>
+    <aspectTerms>
+      <aspectTerm term="USB 2 ports" polarity="neutral" from="31" to="42"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="313">
+    <text>No startup disk was not included but that may be my fault .</text>
+    <aspectTerms>
+      <aspectTerm term="startup disk" polarity="neutral" from="3" to="15"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="314">
+    <text>There is no &quot;tools&quot; menu .</text>
+    <aspectTerms>
+      <aspectTerm term="&quot;tools&quot; menu" polarity="neutral" from="12" to="24"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="315">
+    <text>It is very fast and has everything that I need except for a word program .</text>
+    <aspectTerms>
+      <aspectTerm term="word program" polarity="negative" from="60" to="72"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="316">
+    <text>Needs a CD/DVD drive and a bigger power switch .</text>
+    <aspectTerms>
+      <aspectTerm term="CD/DVD drive" polarity="neutral" from="8" to="20"/>
+      <aspectTerm term="power switch" polarity="negative" from="34" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="317">
+    <text>My laptop with Windows 7 crashed and I did not want Windows 8 .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 7" polarity="negative" from="15" to="24"/>
+      <aspectTerm term="Windows 8" polarity="negative" from="52" to="61"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="318">
+    <text>Easy to install also small to leave anywhere at your bedroom also very easy to configure for ADSl cable or wifi .</text>
+    <aspectTerms>
+      <aspectTerm term="install" polarity="positive" from="8" to="15"/>
+      <aspectTerm term="configure for ADSl cable or wifi" polarity="positive" from="79" to="111"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="319">
+    <text>Nice packing .</text>
+    <aspectTerms>
+      <aspectTerm term="packing" polarity="positive" from="5" to="12"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="320">
+    <text>I switched to this because I wanted something different , even though I miss windows .</text>
+    <aspectTerms>
+      <aspectTerm term="windows" polarity="positive" from="77" to="84"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="321">
+    <text>Apple no longer includes iDVD with the computer and furthermore , Apple does n&#x27;t even offer it anymore !</text>
+    <aspectTerms>
+      <aspectTerm term="iDVD" polarity="negative" from="25" to="29"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="322">
+    <text>I also wanted Windows 7 , which this one has .</text>
+    <aspectTerms>
+      <aspectTerm term="Windows 7" polarity="positive" from="14" to="23"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="323">
+    <text>At first , I feel a little bit uncomfortable in using the Mac system .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac system" polarity="negative" from="58" to="68"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="324">
+    <text>I am used to computers with windows so I am having a little difficulty finding my way around .</text>
+    <aspectTerms>
+      <aspectTerm term="windows" polarity="neutral" from="28" to="35"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="325">
+    <text>It just works out of the box and you have a lot of cool software included with the OS .</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="8" to="13"/>
+      <aspectTerm term="software" polarity="positive" from="56" to="64"/>
+      <aspectTerm term="OS" polarity="neutral" from="83" to="85"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="326">
+    <text>its as advertised on here ... it works great and is not a waste of money !</text>
+    <aspectTerms>
+      <aspectTerm term="works" polarity="positive" from="33" to="38"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="327">
+    <text>Runs like a champ ...</text>
+    <aspectTerms>
+      <aspectTerm term="Runs" polarity="positive" from="0" to="4"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="328">
+    <text>Premium price for the OS more than anything else .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="8" to="13"/>
+      <aspectTerm term="OS" polarity="neutral" from="22" to="24"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="329">
+    <text>I was a little concerned about the touch pad based on reviews , but I &#x27;ve found it fine to work with .</text>
+    <aspectTerms>
+      <aspectTerm term="touch pad" polarity="positive" from="35" to="44"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="330">
+    <text>The sound as mentioned earlier is n&#x27;t the best , but it can be solved with headphones .</text>
+    <aspectTerms>
+      <aspectTerm term="headphones" polarity="neutral" from="75" to="85"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="331">
+    <text>However , the experience was great since the OS does not become unstable and the application will simply shutdown and reopen .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="positive" from="45" to="47"/>
+      <aspectTerm term="application" polarity="positive" from="81" to="92"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="332">
+    <text>If you ask me , for this price it should be included .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="negative" from="25" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="333">
+    <text>The battery is not as shown in the product photos .</text>
+    <aspectTerms>
+      <aspectTerm term="battery" polarity="negative" from="4" to="11"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="334">
+    <text>Shipping was quick and product described was the product sent and so much more ...</text>
+    <aspectTerms>
+      <aspectTerm term="Shipping" polarity="positive" from="0" to="8"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="335">
+    <text>the retina display display make pictures i took years ago jaw dropping .</text>
+    <aspectTerms>
+      <aspectTerm term="retina display display" polarity="positive" from="4" to="26"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="336">
+    <text>The Mac Mini is probably the simplest example of compact computing out there .</text>
+    <aspectTerms>
+      <aspectTerm term="compact computing" polarity="positive" from="49" to="66"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="337">
+    <text>Instead , I &#x27;ll focus more on the actual performance and feature set of the hardware itself so you can make an educated decision on which Mac to buy .</text>
+    <aspectTerms>
+      <aspectTerm term="performance and feature set of the hardware" polarity="neutral" from="41" to="84"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="338">
+    <text>Other ports include FireWire 800 , Gigabit Ethernet , MagSafe port , Microphone jack .</text>
+    <aspectTerms>
+      <aspectTerm term="ports" polarity="neutral" from="6" to="11"/>
+      <aspectTerm term="Gigabit Ethernet" polarity="neutral" from="35" to="51"/>
+      <aspectTerm term="MagSafe port" polarity="neutral" from="54" to="66"/>
+      <aspectTerm term="Microphone jack" polarity="neutral" from="69" to="84"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="339">
+    <text>Other ports include FireWire 80Negative , Gigabit Ethernet , MagSafe port , Microphone jack .</text>
+    <aspectTerms>
+      <aspectTerm term="FireWire 80Negative" polarity="neutral" from="20" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="340">
+    <text>Additionally , there is barely a ventilation system in the computer , and even the simple activity of watching videos let alone playing steam games causes the laptop to get very very hot , and in fact impossible to keep on lap .</text>
+    <aspectTerms>
+      <aspectTerm term="ventilation system" polarity="negative" from="33" to="51"/>
+      <aspectTerm term="watching videos" polarity="neutral" from="102" to="117"/>
+      <aspectTerm term="playing steam games" polarity="neutral" from="128" to="147"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="341">
+    <text>Chatting with Acer support , I was advised the problem was corrupted operating system files .</text>
+    <aspectTerms>
+      <aspectTerm term="Acer support" polarity="neutral" from="14" to="26"/>
+      <aspectTerm term="operating system files" polarity="neutral" from="69" to="91"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="342">
+    <text>It &#x27;s been a couple weeks since the purchase and I &#x27;m struggle with finding the correct keys -LRB- but that was expected -RRB- .</text>
+    <aspectTerms>
+      <aspectTerm term="keys" polarity="neutral" from="88" to="92"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="343">
+    <text>Many people complain about the new OS , and it &#x27;s urgent for Apple to fix it asap !</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="negative" from="35" to="37"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="344">
+    <text>Now that I have upgraded to Lion I am much happier about MAC OS and have just bought an iMac for office .</text>
+    <aspectTerms>
+      <aspectTerm term="Lion" polarity="positive" from="28" to="32"/>
+      <aspectTerm term="MAC OS" polarity="positive" from="57" to="63"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="345">
+    <text>User upgradeable RAM and HDD .</text>
+    <aspectTerms>
+      <aspectTerm term="RAM" polarity="positive" from="17" to="20"/>
+      <aspectTerm term="HDD" polarity="positive" from="25" to="28"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="346">
+    <text>But I wanted the Pro for the CD/DVD player .</text>
+    <aspectTerms>
+      <aspectTerm term="CD/DVD player" polarity="positive" from="29" to="42"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="347">
+    <text>I was a little worry at first because I do n&#x27;t have a lot of experience with os.x and windows has always been second nature to me after many years of using windows .</text>
+    <aspectTerms>
+      <aspectTerm term="os.x" polarity="neutral" from="77" to="81"/>
+      <aspectTerm term="windows" polarity="positive" from="86" to="93"/>
+      <aspectTerm term="windows" polarity="neutral" from="156" to="163"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="348">
+    <text>With the softwares supporting the use of other OS makes it much better .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="neutral" from="47" to="49"/>
+      <aspectTerm term="softwares" polarity="neutral" from="9" to="18"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="349">
+    <text>I then upgraded to Mac OS X 10.8 &quot;Mountain Lion&quot; .</text>
+    <aspectTerms>
+      <aspectTerm term="Mac OS X 10.8 &quot;Mountain Lion&quot;" polarity="neutral" from="19" to="48"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="350">
+    <text>I was considering buying the Air , but in reality , this one has a more powerful performance and seems much more convenient , even though it &#x27;s about .20 inch thicker and 2 lbs heavier .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="81" to="92"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="351">
+    <text>At home and the office it gets plugged into an external 24 &#x27;&#x27; LCD screen , so built in screen size is not terribly important .</text>
+    <aspectTerms>
+      <aspectTerm term="built in screen size" polarity="neutral" from="78" to="98"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="352">
+    <text>At home and the office it gets plugged into an external 24&quot; LCD screen , so built in screen size is not terribly important .</text>
+    <aspectTerms>
+      <aspectTerm term="external 24&quot; LCD screen" polarity="neutral" from="47" to="70"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="353">
+    <text>Just beware no DVD slot so when I went to install software I had on CD I could n&#x27;t .</text>
+    <aspectTerms>
+      <aspectTerm term="install software" polarity="negative" from="42" to="58"/>
+      <aspectTerm term="DVD slot" polarity="neutral" from="15" to="23"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="354">
+    <text>I bought it to be able to dedicate a small , portable laptop to my writing and was surprised to learn that I needed to buy a word processing program to do so .</text>
+    <aspectTerms>
+      <aspectTerm term="word processing program" polarity="neutral" from="125" to="148"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="355">
+    <text>This version of MacBook Pro runs on a third-generation CPU (&quot;Ivy Bridge&quot;) , not the latest fourth-generation Haswell CPU the 2013 version has .</text>
+    <aspectTerms>
+      <aspectTerm term="third-generation CPU (&quot;Ivy Bridge&quot;)" polarity="neutral" from="38" to="73"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="356">
+    <text>This version of MacBook Pro runs on a third-generation CPU -LRB- `` Ivy Bridge &#x27;&#x27; -RRB- , not the latest fourth-generation Haswell CPU the 2013 version has .</text>
+    <aspectTerms>
+      <aspectTerm term="fourth-generation Haswell CPU" polarity="neutral" from="105" to="134"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="357">
+    <text>No Cd Rom in the new version there &#x27;s no way I &#x27;m spending that kind of money on something has less features than the older version .</text>
+    <aspectTerms>
+      <aspectTerm term="Cd Rom" polarity="neutral" from="3" to="9"/>
+      <aspectTerm term="features" polarity="negative" from="100" to="108"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="358">
+    <text>the volume is really low to low for a laptopwas not expectin t volume to be so lowan i hate that about this computer</text>
+    <aspectTerms>
+      <aspectTerm term="volume" polarity="negative" from="4" to="10"/>
+      <aspectTerm term="volume" polarity="negative" from="63" to="69"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="359">
+    <text>and its not hard to accidentally bang it against something so i recommend getting a case to protect it .</text>
+    <aspectTerms>
+      <aspectTerm term="case" polarity="neutral" from="84" to="88"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="360">
+    <text>I got this at an amazing price from Amazon and it arrived just in time .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="25" to="30"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="361">
+    <text>Every time I log into the system after a few hours , there is this endlessly frustrating process that I have to go through .</text>
+    <aspectTerms>
+      <aspectTerm term="log into the system" polarity="negative" from="13" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="362">
+    <text>Put a SSD and use a 21&quot; LED screen , this set up is silky smooth !</text>
+    <aspectTerms>
+      <aspectTerm term="21&quot; LED screen" polarity="neutral" from="20" to="34"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="363">
+    <text>Put a SSD and use a 21 &#x27;&#x27; LED screen , this set up is silky smooth !</text>
+    <aspectTerms>
+      <aspectTerm term="SSD" polarity="neutral" from="6" to="9"/>
+      <aspectTerm term="set up" polarity="positive" from="44" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="364">
+    <text>The case is now slightly larger than the previous generation , but the lack of an external power supply justifies the small increase in size .</text>
+    <aspectTerms>
+      <aspectTerm term="case" polarity="negative" from="4" to="8"/>
+      <aspectTerm term="external power supply" polarity="neutral" from="82" to="103"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="365">
+    <text>I had to buy a wireless mouse to go with it , as I am old school and hate the pad , but knew that before I bought it , now it works great , need to get adjusted to the key board , as I am used to a bigger one and pounding .</text>
+    <aspectTerms>
+      <aspectTerm term="wireless mouse" polarity="neutral" from="15" to="29"/>
+      <aspectTerm term="pad" polarity="negative" from="78" to="81"/>
+      <aspectTerm term="works" polarity="positive" from="126" to="131"/>
+      <aspectTerm term="key board" polarity="neutral" from="168" to="177"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="366">
+    <text>When considering a Mac , look at the total cost of ownership and not just the initial price tag .</text>
+    <aspectTerms>
+      <aspectTerm term="cost of ownership" polarity="neutral" from="43" to="60"/>
+      <aspectTerm term="price tag" polarity="neutral" from="86" to="95"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="367">
+    <text>Has all the other features I wanted including a VGA port , HDMI , ethernet and 3 USB ports .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="positive" from="18" to="26"/>
+      <aspectTerm term="VGA port" polarity="neutral" from="48" to="56"/>
+      <aspectTerm term="HDMI" polarity="neutral" from="59" to="63"/>
+      <aspectTerm term="ethernet" polarity="neutral" from="66" to="74"/>
+      <aspectTerm term="USB ports" polarity="neutral" from="81" to="90"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="368">
+    <text>The only thing I dislike about this laptop are the rubber pads found on the bottom of the computer for grip .</text>
+    <aspectTerms>
+      <aspectTerm term="rubber pads" polarity="negative" from="51" to="62"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="369">
+    <text>It &#x27;s a decent computer for the price and hopefully it will last a long time .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="neutral" from="32" to="37"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="370">
+    <text>The nicest part is the low heat output and ultra quiet operation .</text>
+    <aspectTerms>
+      <aspectTerm term="heat output" polarity="positive" from="27" to="38"/>
+      <aspectTerm term="operation" polarity="positive" from="55" to="64"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="371">
+    <text>I will upgrade the ram myself -LRB- because with this model you can you can do it -RRB- later on .</text>
+    <aspectTerms>
+      <aspectTerm term="upgrade the ram" polarity="positive" from="7" to="22"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="372">
+    <text>The price is 200 dollars down .</text>
+    <aspectTerms>
+      <aspectTerm term="price" polarity="positive" from="4" to="9"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="373">
+    <text>this Mac Mini does not have a built-in mic , and it would seem that its Mac OS 10.9 does not handle external microphones properly .</text>
+    <aspectTerms>
+      <aspectTerm term="built-in mic" polarity="neutral" from="30" to="42"/>
+      <aspectTerm term="Mac OS 10.9" polarity="negative" from="72" to="83"/>
+      <aspectTerm term="external microphones" polarity="neutral" from="100" to="120"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="374">
+    <text>A lot of features and shortcuts on the MBP that I was never exposed to on a normal PC .</text>
+    <aspectTerms>
+      <aspectTerm term="features" polarity="neutral" from="9" to="17"/>
+      <aspectTerm term="shortcuts" polarity="neutral" from="22" to="31"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="375">
+    <text>Was n&#x27;t sure if I was going to like it much less love it so I went to a local best buy and played around with the IOS system on a Mac Pro and it was totally unique and different .</text>
+    <aspectTerms>
+      <aspectTerm term="IOS system" polarity="positive" from="114" to="124"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="376">
+    <text>air has higher resolution but the fonts are small .</text>
+    <aspectTerms>
+      <aspectTerm term="resolution" polarity="positive" from="15" to="25"/>
+      <aspectTerm term="fonts" polarity="negative" from="34" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="377">
+    <text>working with Mac is so much easier , so many cool features .</text>
+    <aspectTerms>
+      <aspectTerm term="working" polarity="positive" from="0" to="7"/>
+      <aspectTerm term="features" polarity="positive" from="50" to="58"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="378">
+    <text>I like the brightness and adjustments .</text>
+    <aspectTerms>
+      <aspectTerm term="brightness" polarity="positive" from="11" to="21"/>
+      <aspectTerm term="adjustments" polarity="positive" from="26" to="37"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="379">
+    <text>I only wish this mac had a CD/DVD player built in .</text>
+    <aspectTerms>
+      <aspectTerm term="CD/DVD player" polarity="neutral" from="27" to="40"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="380">
+    <text>The only thing I miss is that my old Alienware laptop had backlit keys .</text>
+    <aspectTerms>
+      <aspectTerm term="backlit keys" polarity="negative" from="58" to="70"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="381">
+    <text>The only thing I miss are the &quot;Home/End&quot; type keys and other things that I grew accustomed to after so long .</text>
+    <aspectTerms>
+      <aspectTerm term="&quot;Home/End&quot; type keys" polarity="neutral" from="30" to="50"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="382">
+    <text>So happy with this purchase , I just wish it came with Microsoft Word .</text>
+    <aspectTerms>
+      <aspectTerm term="Microsoft Word" polarity="neutral" from="55" to="69"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="383">
+    <text>It has enough memory and speed to run my business with all the flexibility that comes with a laptop .</text>
+    <aspectTerms>
+      <aspectTerm term="memory" polarity="positive" from="14" to="20"/>
+      <aspectTerm term="speed" polarity="positive" from="25" to="30"/>
+      <aspectTerm term="flexibility" polarity="positive" from="63" to="74"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="384">
+    <text>The speed , the simplicity , the design . . it is lightyears ahead of any PC I have ever owned .</text>
+    <aspectTerms>
+      <aspectTerm term="speed" polarity="positive" from="4" to="9"/>
+      <aspectTerm term="simplicity" polarity="positive" from="16" to="26"/>
+      <aspectTerm term="design" polarity="positive" from="33" to="39"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="385">
+    <text>The battery life is excellent , the display is excellent , and downloading apps is a breeze .</text>
+    <aspectTerms>
+      <aspectTerm term="battery life" polarity="positive" from="4" to="16"/>
+      <aspectTerm term="display" polarity="positive" from="36" to="43"/>
+      <aspectTerm term="downloading apps" polarity="positive" from="63" to="79"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="386">
+    <text>The screen , the software and the smoothness of the operating system .</text>
+    <aspectTerms>
+      <aspectTerm term="screen" polarity="positive" from="4" to="10"/>
+      <aspectTerm term="software" polarity="positive" from="17" to="25"/>
+      <aspectTerm term="operating system" polarity="positive" from="52" to="68"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="387">
+    <text>i have dropped mine a couple times with only a slim plastic case covering it .</text>
+    <aspectTerms>
+      <aspectTerm term="slim plastic case" polarity="neutral" from="47" to="64"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="388">
+    <text>I also made a recovery USB stick .</text>
+    <aspectTerms>
+      <aspectTerm term="recovery USB stick" polarity="neutral" from="14" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="389">
+    <text>But with this laptop , the bass is very weak and the sound comes out sounding tinny .</text>
+    <aspectTerms>
+      <aspectTerm term="bass" polarity="negative" from="27" to="31"/>
+      <aspectTerm term="sound" polarity="negative" from="53" to="58"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="390">
+    <text>The built quality is really good , I was so Happy and excited about this Product .</text>
+    <aspectTerms>
+      <aspectTerm term="built quality" polarity="positive" from="4" to="17"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="391">
+    <text>I am loving the fast performance also .</text>
+    <aspectTerms>
+      <aspectTerm term="performance" polarity="positive" from="21" to="32"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="392">
+    <text>Further , this Mac Mini has a sloppy Bluetooth interface -LRB- courtesy of the Mac OS -RRB- and the range is poor .</text>
+    <aspectTerms>
+      <aspectTerm term="Bluetooth interface" polarity="negative" from="37" to="56"/>
+      <aspectTerm term="Mac OS" polarity="negative" from="79" to="85"/>
+      <aspectTerm term="range" polarity="negative" from="100" to="105"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="393">
+    <text>If you start on the far right side and scroll to your left the start menu will automatically come up .</text>
+    <aspectTerms>
+      <aspectTerm term="start menu" polarity="neutral" from="63" to="73"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="394">
+    <text>My only gripe would be the need to add more RAM .</text>
+    <aspectTerms>
+      <aspectTerm term="RAM" polarity="negative" from="44" to="47"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="395">
+    <text>Fine if you have a touch screen .</text>
+    <aspectTerms>
+      <aspectTerm term="touch screen" polarity="neutral" from="19" to="31"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="396">
+    <text>As far as user type - I dabble in everything from games -LRB- WoW -RRB- to Photoshop , but nothing professionally .</text>
+    <aspectTerms>
+      <aspectTerm term="games" polarity="neutral" from="50" to="55"/>
+      <aspectTerm term="Photoshop" polarity="neutral" from="75" to="84"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="397">
+    <text>I re-seated the &quot;WLAN&quot; card inside and re-installed the LAN device drivers .</text>
+    <aspectTerms>
+      <aspectTerm term="&quot;WLAN&quot; card" polarity="neutral" from="16" to="27"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="398">
+    <text>I re-seated the `` WLAN &#x27;&#x27; card inside and re-installed the LAN device drivers .</text>
+    <aspectTerms>
+      <aspectTerm term="LAN device drivers" polarity="neutral" from="60" to="78"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="399">
+    <text>This by far beats any computer out on the market today built well , battery life AMAZING .</text>
+    <aspectTerms>
+      <aspectTerm term="built" polarity="positive" from="55" to="60"/>
+      <aspectTerm term="battery life" polarity="positive" from="68" to="80"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="400">
+    <text>The OS is easy , and offers all kinds of surprises .</text>
+    <aspectTerms>
+      <aspectTerm term="OS" polarity="positive" from="4" to="6"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="401">
+    <text>I had to get Apple Customer Support to correct the problem .</text>
+    <aspectTerms>
+      <aspectTerm term="Apple Customer Support" polarity="neutral" from="13" to="35"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="402">
+    <text>A veryimportant feature is Firewire 80Negative which in my experience works better then USB3 -LRB- in PC enabled with USB3 -RRB- I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7 .</text>
+    <aspectTerms>
+      <aspectTerm term="Firewire 80Negative" polarity="positive" from="27" to="46"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="403">
+    <text>A veryimportant feature is Firewire 800 which in my experience works better then USB3 -LRB- in PC enabled with USB3 -RRB- I was not originally sold on the MAC OS I felt it was inferior in many ways To Windows 7 .</text>
+    <aspectTerms>
+      <aspectTerm term="USB3" polarity="negative" from="81" to="85"/>
+      <aspectTerm term="USB3" polarity="neutral" from="111" to="115"/>
+      <aspectTerm term="MAC OS" polarity="negative" from="155" to="161"/>
+      <aspectTerm term="Windows 7" polarity="positive" from="201" to="210"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="404">
+    <text>I like iTunes , the apparent security , the Mini form factor , all the nice graphics stuff .</text>
+    <aspectTerms>
+      <aspectTerm term="iTunes" polarity="positive" from="7" to="13"/>
+      <aspectTerm term="security" polarity="positive" from="29" to="37"/>
+      <aspectTerm term="Mini form factor" polarity="positive" from="44" to="60"/>
+      <aspectTerm term="graphics stuff" polarity="positive" from="76" to="90"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="405">
+    <text>The first time I used the card reader it took half an hour and a pair of tweezers to remove the card .</text>
+    <aspectTerms>
+      <aspectTerm term="card reader" polarity="negative" from="26" to="37"/>
+      <aspectTerm term="remove the card" polarity="negative" from="85" to="100"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="406">
+    <text>After replacing the spinning hard disk with an ssd drive , my mac is just flying .</text>
+    <aspectTerms>
+      <aspectTerm term="spinning hard disk" polarity="neutral" from="20" to="38"/>
+      <aspectTerm term="ssd drive" polarity="positive" from="47" to="56"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="407">
+    <text>I know some people complained about HDMI issues but they released a firmware patch to address that issue .</text>
+    <aspectTerms>
+      <aspectTerm term="HDMI" polarity="neutral" from="36" to="40"/>
+      <aspectTerm term="firmware patch" polarity="neutral" from="68" to="82"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="408">
+    <text>With the needs of a professional photographer I generally need to keep up with the best specs .</text>
+    <aspectTerms>
+      <aspectTerm term="specs" polarity="neutral" from="88" to="93"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="409">
+    <text>packing and everything was perfect</text>
+    <aspectTerms>
+      <aspectTerm term="packing" polarity="positive" from="0" to="7"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="410">
+    <text>I called Toshiba where I gave them the serial number and they informed me that they were having issues with the mother boards .</text>
+    <aspectTerms>
+      <aspectTerm term="mother boards" polarity="neutral" from="112" to="125"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="411">
+    <text>I seem to be having repeat problems as the Mother Board in this one is diagnosed as faulty , related to the graphics card .</text>
+    <aspectTerms>
+      <aspectTerm term="Mother Board" polarity="negative" from="43" to="55"/>
+      <aspectTerm term="graphics card" polarity="negative" from="108" to="121"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="412">
+    <text>It also comes with 4G of RAM but if you &#x27;re like me you want to max that out so I immediately put 8G of RAM in her and I &#x27;ve never used a computer that performs better .</text>
+    <aspectTerms>
+      <aspectTerm term="4G of RAM" polarity="neutral" from="19" to="28"/>
+      <aspectTerm term="8G of RAM" polarity="neutral" from="98" to="107"/>
+      <aspectTerm term="performs" polarity="positive" from="152" to="160"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="413">
+    <text>This computer is also awesome for my sons virtual home schooling .</text>
+    <aspectTerms>
+      <aspectTerm term="virtual home schooling" polarity="positive" from="42" to="64"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="414">
+    <text>Cost is more as compared to other brands .</text>
+    <aspectTerms>
+      <aspectTerm term="Cost" polarity="negative" from="0" to="4"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="415">
+    <text>also ... - excellent operating system - size and weight for optimal mobility - excellent durability of the battery - the functions provided by the trackpad is unmatched by any other brand -</text>
+    <aspectTerms>
+      <aspectTerm term="operating system" polarity="positive" from="21" to="37"/>
+      <aspectTerm term="size" polarity="positive" from="40" to="44"/>
+      <aspectTerm term="weight" polarity="positive" from="49" to="55"/>
+      <aspectTerm term="mobility" polarity="positive" from="68" to="76"/>
+      <aspectTerm term="durability of the battery" polarity="positive" from="89" to="114"/>
+      <aspectTerm term="functions provided by the trackpad" polarity="positive" from="121" to="155"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="416">
+    <text>This hardware seems to be better than the iMac in that it is n&#x27;t $ 1400 and smaller .</text>
+    <aspectTerms>
+      <aspectTerm term="hardware" polarity="positive" from="5" to="13"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="417">
+    <text>I &#x27;ve had it for about 2 months now and found no issues with software or updates .</text>
+    <aspectTerms>
+      <aspectTerm term="software" polarity="neutral" from="61" to="69"/>
+      <aspectTerm term="updates" polarity="neutral" from="73" to="80"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="418">
+    <text>the latest version does not have a disc drive .</text>
+    <aspectTerms>
+      <aspectTerm term="disc drive" polarity="neutral" from="35" to="45"/>
+    </aspectTerms>
+  </sentence>
+  <sentence id="419">
+    <text>Screen - although some people might complain about low res which I think is ridiculous .</text>
+    <aspectTerms>
+      <aspectTerm term="Screen" polarity="positive" from="0" to="6"/>
+      <aspectTerm term="res" polarity="positive" from="55" to="58"/>
+    </aspectTerms>
+  </sentence>
+</sentences>

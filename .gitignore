@@ -1,0 +1,13 @@
+cache/
+runs/
+_smoke/
+__pycache__/
+*.pyc
+*.pt
+.venv/
+venv/
+.env
+*.log
+predictions/
+logs/
+results_summary.md
